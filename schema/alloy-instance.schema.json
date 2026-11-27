@@ -1,0 +1,203 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://haslab.github.io/alloy-instance-format/0.1.0/alloy-instance.schema.json",
+  "title": "Alloy instance or trace",
+  "description": "Shared interchange document for Alloy instance producers and consumers.",
+  "type": "object",
+  "required": [
+    "states",
+    "loop"
+  ],
+  "properties": {
+    "states": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/state"
+      }
+    },
+    "loop": {
+      "type": "integer",
+      "minimum": -1,
+      "description": "-1 for a single instance; otherwise the zero-based trace loop target."
+    },
+    "scope": true,
+    "metadata": true
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "loop": {
+            "const": -1
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "states": {
+            "maxItems": 1
+          }
+        }
+      }
+    }
+  ],
+  "additionalProperties": true,
+  "$defs": {
+    "state": {
+      "type": "object",
+      "required": [
+        "types",
+        "sets",
+        "rels"
+      ],
+      "properties": {
+        "types": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/type"
+          }
+        },
+        "sets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/subset"
+          }
+        },
+        "rels": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/field"
+          }
+        },
+        "skolems": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/relation"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "type": {
+      "description": "A primitive type has one primitive parent, or null for a root of the type forest.",
+      "allOf": [
+        {
+          "$ref": "#/$defs/node"
+        },
+        {
+          "required": ["parent"],
+          "properties": {
+            "parent": {
+              "anyOf": [
+                {"type": "string", "minLength": 1},
+                {"type": "null"}
+              ]
+            },
+            "parents": false
+          }
+        }
+      ]
+    },
+    "subset": {
+      "description": "A subset may have multiple parents, as in sig S in A + B.",
+      "allOf": [
+        {
+          "$ref": "#/$defs/node"
+        },
+        {
+          "required": ["parents"],
+          "properties": {
+            "parents": {
+              "type": "array",
+              "minItems": 1,
+              "items": {"type": "string", "minLength": 1},
+              "uniqueItems": true
+            },
+            "parent": false
+          }
+        }
+      ]
+    },
+    "node": {
+      "type": "object",
+      "required": [
+        "name",
+        "atoms"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "atoms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "relation": {
+      "type": "object",
+      "required": [
+        "name",
+        "types",
+        "atoms"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "types": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "atoms": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "field": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/relation"
+        },
+        {
+          "type": "object",
+          "required": [
+            "owner"
+          ],
+          "properties": {
+            "owner": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    }
+  }
+}

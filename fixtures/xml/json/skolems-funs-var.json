@@ -1,0 +1,97 @@
+{
+  "states" : [ {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/X",
+      "parent" : "univ",
+      "atoms" : [ "X$0" ]
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "X$0" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ {
+      "name" : "r",
+      "owner" : "this/X",
+      "types" : [ [ "this/X", "this/X" ] ],
+      "atoms" : [ [ "X$0", "X$0" ] ],
+      "isVar" : true
+    } ],
+    "skolems" : [ {
+      "name" : "$this/x",
+      "types" : [ [ "this/X" ] ],
+      "atoms" : [ [ "X$0" ] ]
+    } ]
+  }, {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/X",
+      "parent" : "univ",
+      "atoms" : [ "X$0" ]
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "X$0" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ {
+      "name" : "r",
+      "owner" : "this/X",
+      "types" : [ [ "this/X", "this/X" ] ],
+      "atoms" : [ ],
+      "isVar" : true
+    } ],
+    "skolems" : [ {
+      "name" : "$this/x",
+      "types" : [ [ "this/X" ] ],
+      "atoms" : [ ]
+    } ]
+  } ],
+  "loop" : 0,
+  "scope" : {
+    "bitwidth" : 4,
+    "maxseq" : 3,
+    "mintrace" : 1,
+    "maxtrace" : 10
+  },
+  "metadata" : {
+    "builddate" : "2025-01-09T08:17:18.350Z",
+    "command" : "Run run$1 for 3",
+    "filename" : "models/skolems-funs-var.als",
+    "tracelength" : 2,
+    "sources" : {
+      "models/skolems-funs-var.als" : "sig X {\n  var r : set X\n}\n\nfun x : X {\n\tr.X\n}\n\nrun { always x != x' } for 3"
+    }
+  }
+}

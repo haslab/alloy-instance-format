@@ -1,0 +1,67 @@
+{
+  "states" : [ {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/A",
+      "parent" : "univ",
+      "atoms" : [ "A$0" ]
+    }, {
+      "name" : "this/B",
+      "parent" : "univ",
+      "atoms" : [ "B$0" ]
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "A$0", "B$0" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ {
+      "name" : "this/X",
+      "parents" : [ "this/A", "this/B" ],
+      "atoms" : [ "A$0", "B$0" ],
+      "isExact" : true
+    } ],
+    "rels" : [ {
+      "name" : "r",
+      "owner" : "this/X",
+      "types" : [ [ "this/A", "this/A" ], [ "this/B", "this/A" ] ],
+      "atoms" : [ [ "A$0", "A$0" ], [ "B$0", "A$0" ] ]
+    }, {
+      "name" : "s",
+      "owner" : "this/X",
+      "types" : [ [ "this/A", "univ", "this/B" ], [ "this/B", "univ", "this/B" ] ],
+      "atoms" : [ ]
+    } ],
+    "skolems" : [ ]
+  } ],
+  "loop" : -1,
+  "scope" : {
+    "bitwidth" : 4,
+    "maxseq" : 3,
+    "mintrace" : -1,
+    "maxtrace" : -1
+  },
+  "metadata" : {
+    "builddate" : "2025-01-09T08:17:18.350Z",
+    "command" : "Run run$1 for 3 but exactly 1 A, exactly 1 B",
+    "filename" : "models/hierarchy-exact-union.als",
+    "tracelength" : 1,
+    "sources" : {
+      "models/hierarchy-exact-union.als" : "sig A, B {}\nsig X = A + B {\n    r : A,\n    s : univ -> B\n}\nrun {} for 3 but exactly 1 A, exactly 1 B\n"
+    }
+  }
+}

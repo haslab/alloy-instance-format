@@ -1,0 +1,87 @@
+{
+  "states" : [ {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/Y",
+      "parent" : "univ",
+      "atoms" : [ "Y$0" ],
+      "isVar" : true
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "Y$0" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ ],
+    "skolems" : [ {
+      "name" : "$x",
+      "types" : [ [ "this/Y" ] ],
+      "atoms" : [ [ "Y$0" ] ]
+    } ]
+  }, {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/Y",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isVar" : true
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ ],
+    "skolems" : [ {
+      "name" : "$x",
+      "types" : [ [ "this/Y" ] ],
+      "atoms" : [ [ "Y$0" ] ]
+    } ]
+  } ],
+  "loop" : 1,
+  "scope" : {
+    "bitwidth" : 4,
+    "maxseq" : 3,
+    "mintrace" : 1,
+    "maxtrace" : 10
+  },
+  "metadata" : {
+    "builddate" : "2025-01-09T08:17:18.350Z",
+    "command" : "Run run$1 for 3",
+    "filename" : "models/skolems-some-var.als",
+    "tracelength" : 2,
+    "sources" : {
+      "models/skolems-some-var.als" : "var sig Y {}\n\nrun { some x:Y | eventually x not in Y } for 3"
+    }
+  }
+}

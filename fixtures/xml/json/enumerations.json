@@ -1,0 +1,92 @@
+{
+  "states" : [ {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2", "3" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/Red",
+      "parent" : "this/Color",
+      "atoms" : [ "Red$0" ],
+      "isOne" : true
+    }, {
+      "name" : "this/Green",
+      "parent" : "this/Color",
+      "atoms" : [ "Green$0" ],
+      "isOne" : true
+    }, {
+      "name" : "this/Blue",
+      "parent" : "this/Color",
+      "atoms" : [ "Blue$0" ],
+      "isOne" : true
+    }, {
+      "name" : "this/Color",
+      "parent" : "univ",
+      "atoms" : [ "Red$0", "Green$0", "Blue$0" ],
+      "isAbstract" : true,
+      "isEnum" : true
+    }, {
+      "name" : "this/Item",
+      "parent" : "univ",
+      "atoms" : [ "Item$0", "Item$1", "Item$2", "Item$3" ]
+    }, {
+      "name" : "ordering/Ord",
+      "parent" : "univ",
+      "atoms" : [ "ordering/Ord$0" ],
+      "isOne" : true,
+      "isPrivate" : true
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "Red$0", "Green$0", "Blue$0", "Item$0", "Item$1", "Item$2", "Item$3", "ordering/Ord$0" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ {
+      "name" : "color",
+      "owner" : "this/Item",
+      "types" : [ [ "this/Item", "this/Color" ] ],
+      "atoms" : [ [ "Item$0", "Blue$0" ], [ "Item$1", "Green$0" ], [ "Item$2", "Green$0" ], [ "Item$2", "Blue$0" ], [ "Item$3", "Red$0" ] ]
+    }, {
+      "name" : "First",
+      "owner" : "ordering/Ord",
+      "types" : [ [ "ordering/Ord", "this/Color" ] ],
+      "atoms" : [ [ "ordering/Ord$0", "Red$0" ] ],
+      "isPrivate" : true
+    }, {
+      "name" : "Next",
+      "owner" : "ordering/Ord",
+      "types" : [ [ "ordering/Ord", "this/Color", "this/Color" ] ],
+      "atoms" : [ [ "ordering/Ord$0", "Red$0", "Green$0" ], [ "ordering/Ord$0", "Green$0", "Blue$0" ] ],
+      "isPrivate" : true
+    } ],
+    "skolems" : [ ]
+  } ],
+  "loop" : -1,
+  "scope" : {
+    "bitwidth" : 4,
+    "maxseq" : 4,
+    "mintrace" : -1,
+    "maxtrace" : -1
+  },
+  "metadata" : {
+    "builddate" : "2025-01-09T08:17:18.350Z",
+    "command" : "Run run$1 for exactly 4 Item",
+    "filename" : "models/enumerations.als",
+    "tracelength" : 1,
+    "sources" : {
+      "models/enumerations.als" : "enum Color { Red, Green, Blue }\nsig Item { color: some Color }\nrun { all disj i1,i2: Item | i1.color != i2.color } for exactly 4 Item\n"
+    }
+  }
+}

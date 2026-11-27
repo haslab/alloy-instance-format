@@ -1,0 +1,51 @@
+<alloy builddate="2025-01-09T08:17:18.350Z">
+
+<instance bitwidth="4" maxseq="4" mintrace="-1" maxtrace="-1" command="Run run$1 for 3 but 4 seq, exactly 3 Y" filename="models/builtin-seq.als" tracelength="1" looplength="1">
+
+<sig label="seq/Int" ID="0" parentID="1" builtin="yes">
+</sig>
+
+<sig label="Int" ID="1" parentID="2" builtin="yes">
+</sig>
+
+<sig label="String" ID="3" parentID="2" builtin="yes">
+</sig>
+
+<sig label="this/X" ID="4" parentID="2">
+   <atom label="X$0"/>
+</sig>
+
+<sig label="this/Y" ID="5" parentID="2">
+   <atom label="Y$0"/>
+   <atom label="Y$1"/>
+   <atom label="Y$2"/>
+</sig>
+
+<field label="r" ID="6" parentID="5">
+   <tuple> <atom label="Y$1"/> <atom label="0"/> <atom label="X$0"/> </tuple>
+   <tuple> <atom label="Y$2"/> <atom label="0"/> <atom label="X$0"/> </tuple>
+   <tuple> <atom label="Y$2"/> <atom label="1"/> <atom label="X$0"/> </tuple>
+   <tuple> <atom label="Y$2"/> <atom label="2"/> <atom label="X$0"/> </tuple>
+   <tuple> <atom label="Y$2"/> <atom label="3"/> <atom label="X$0"/> </tuple>
+   <types> <type ID="5"/> <type ID="0"/> <type ID="4"/> </types>
+</field>
+
+<field label="s" ID="7" parentID="5">
+   <tuple> <atom label="Y$1"/> <atom label="0"/> <atom label="X$0"/> <atom label="Y$1"/> </tuple>
+   <tuple> <atom label="Y$1"/> <atom label="1"/> <atom label="X$0"/> <atom label="Y$1"/> </tuple>
+   <tuple> <atom label="Y$1"/> <atom label="2"/> <atom label="X$0"/> <atom label="Y$1"/> </tuple>
+   <tuple> <atom label="Y$2"/> <atom label="0"/> <atom label="X$0"/> <atom label="Y$1"/> </tuple>
+   <tuple> <atom label="Y$2"/> <atom label="1"/> <atom label="X$0"/> <atom label="Y$0"/> </tuple>
+   <tuple> <atom label="Y$2"/> <atom label="2"/> <atom label="X$0"/> <atom label="Y$2"/> </tuple>
+   <tuple> <atom label="Y$2"/> <atom label="3"/> <atom label="X$0"/> <atom label="Y$1"/> </tuple>
+   <types> <type ID="5"/> <type ID="0"/> <type ID="4"/> <type ID="5"/> </types>
+</field>
+
+<sig label="univ" ID="2" builtin="yes">
+</sig>
+
+</instance>
+
+<source filename="models/builtin-seq.als" content="sig X {}&#x000a;sig Y {&#x000a;  r: seq X,&#x000a;  s: seq X -&gt; Y&#x000a;}&#x000a;&#x000a;run { &#x000a;&#x0009;all disj y1,y2:Y | inds[y1.r] != inds[y2.r] and ((y1.s).Y).X != ((y2.s).Y).X&#x000a;} for 3 but exactly 3 Y, 4 seq&#x000a;"/>
+
+</alloy>

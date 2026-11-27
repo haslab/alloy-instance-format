@@ -1,0 +1,64 @@
+{
+  "states" : [ {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ "\"String1\"", "\"String0\"", "\"String2\"", "\"hello\"" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/Y",
+      "parent" : "univ",
+      "atoms" : [ "Y$0" ],
+      "isSome" : true
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "\"String1\"", "\"String0\"", "\"String2\"", "\"hello\"", "Y$0" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ {
+      "name" : "this/X",
+      "parents" : [ "String" ],
+      "atoms" : [ "\"String1\"", "\"String0\"", "\"String2\"", "\"hello\"" ],
+      "isSome" : true
+    } ],
+    "rels" : [ {
+      "name" : "r",
+      "owner" : "this/Y",
+      "types" : [ [ "this/Y", "String" ] ],
+      "atoms" : [ [ "Y$0", "\"String1\"" ], [ "Y$0", "\"String0\"" ], [ "Y$0", "\"String2\"" ], [ "Y$0", "\"hello\"" ] ]
+    }, {
+      "name" : "s",
+      "owner" : "this/Y",
+      "types" : [ [ "this/Y", "String", "String" ] ],
+      "atoms" : [ [ "Y$0", "\"String1\"", "\"String1\"" ], [ "Y$0", "\"String1\"", "\"String0\"" ], [ "Y$0", "\"String1\"", "\"String2\"" ], [ "Y$0", "\"String1\"", "\"hello\"" ], [ "Y$0", "\"String0\"", "\"String1\"" ], [ "Y$0", "\"String0\"", "\"String0\"" ], [ "Y$0", "\"String0\"", "\"String2\"" ], [ "Y$0", "\"String0\"", "\"hello\"" ], [ "Y$0", "\"String2\"", "\"String1\"" ], [ "Y$0", "\"String2\"", "\"String0\"" ], [ "Y$0", "\"String2\"", "\"String2\"" ], [ "Y$0", "\"String2\"", "\"hello\"" ], [ "Y$0", "\"hello\"", "\"String1\"" ], [ "Y$0", "\"hello\"", "\"String0\"" ], [ "Y$0", "\"hello\"", "\"String2\"" ] ]
+    } ],
+    "skolems" : [ ]
+  } ],
+  "loop" : -1,
+  "scope" : {
+    "bitwidth" : 4,
+    "maxseq" : 3,
+    "mintrace" : -1,
+    "maxtrace" : -1
+  },
+  "metadata" : {
+    "builddate" : "2025-01-09T08:17:18.350Z",
+    "command" : "Run run$1 for 3 but exactly 4 String",
+    "filename" : "models/builtin-string.als",
+    "tracelength" : 1,
+    "sources" : {
+      "models/builtin-string.als" : "some sig X in String {}\nsome sig Y {\n    r : some String,\n    s : X -> some String\n}\n\nfact {\n    \"hello\" in X\n}\n\nrun {} for 3 but exactly 4 String\n"
+    }
+  }
+}

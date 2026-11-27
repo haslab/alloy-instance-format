@@ -1,0 +1,79 @@
+{
+  "states" : [ {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/A",
+      "parent" : "univ",
+      "atoms" : [ "A$0" ],
+      "isSome" : true
+    }, {
+      "name" : "this/B",
+      "parent" : "univ",
+      "atoms" : [ "B$0", "B$1", "B$2" ],
+      "isSome" : true
+    }, {
+      "name" : "this/C",
+      "parent" : "univ",
+      "atoms" : [ "C$0", "C$1", "C$2" ],
+      "isSome" : true
+    }, {
+      "name" : "this/D",
+      "parent" : "univ",
+      "atoms" : [ "D$0", "D$1", "D$2" ],
+      "isSome" : true
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "A$0", "B$0", "B$1", "B$2", "C$0", "C$1", "C$2", "D$0", "D$1", "D$2" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ {
+      "name" : "r",
+      "owner" : "this/D",
+      "types" : [ [ "this/D", "this/A", "this/B" ] ],
+      "atoms" : [ [ "D$0", "A$0", "B$0" ], [ "D$0", "A$0", "B$1" ], [ "D$0", "A$0", "B$2" ], [ "D$1", "A$0", "B$0" ], [ "D$1", "A$0", "B$1" ], [ "D$1", "A$0", "B$2" ], [ "D$2", "A$0", "B$0" ], [ "D$2", "A$0", "B$1" ], [ "D$2", "A$0", "B$2" ] ]
+    }, {
+      "name" : "s",
+      "owner" : "this/D",
+      "types" : [ [ "this/D", "this/A", "this/B", "this/C" ] ],
+      "atoms" : [ [ "D$0", "A$0", "B$0", "C$0" ], [ "D$0", "A$0", "B$0", "C$1" ], [ "D$0", "A$0", "B$0", "C$2" ], [ "D$0", "A$0", "B$1", "C$0" ], [ "D$0", "A$0", "B$1", "C$1" ], [ "D$0", "A$0", "B$1", "C$2" ], [ "D$0", "A$0", "B$2", "C$0" ], [ "D$0", "A$0", "B$2", "C$1" ], [ "D$0", "A$0", "B$2", "C$2" ], [ "D$1", "A$0", "B$0", "C$0" ], [ "D$1", "A$0", "B$0", "C$1" ], [ "D$1", "A$0", "B$0", "C$2" ], [ "D$1", "A$0", "B$1", "C$0" ], [ "D$1", "A$0", "B$1", "C$1" ], [ "D$1", "A$0", "B$1", "C$2" ], [ "D$1", "A$0", "B$2", "C$0" ], [ "D$1", "A$0", "B$2", "C$1" ], [ "D$1", "A$0", "B$2", "C$2" ], [ "D$2", "A$0", "B$0", "C$0" ], [ "D$2", "A$0", "B$0", "C$1" ], [ "D$2", "A$0", "B$0", "C$2" ], [ "D$2", "A$0", "B$1", "C$0" ], [ "D$2", "A$0", "B$1", "C$1" ], [ "D$2", "A$0", "B$1", "C$2" ], [ "D$2", "A$0", "B$2", "C$0" ], [ "D$2", "A$0", "B$2", "C$1" ], [ "D$2", "A$0", "B$2", "C$2" ] ]
+    }, {
+      "name" : "t",
+      "owner" : "this/D",
+      "types" : [ [ "this/D", "this/A", "this/B", "this/C", "this/D" ] ],
+      "atoms" : [ [ "D$0", "A$0", "B$2", "C$1", "D$0" ], [ "D$1", "A$0", "B$0", "C$0", "D$1" ], [ "D$2", "A$0", "B$0", "C$2", "D$2" ] ]
+    } ],
+    "skolems" : [ ]
+  } ],
+  "loop" : -1,
+  "scope" : {
+    "bitwidth" : 4,
+    "maxseq" : 3,
+    "mintrace" : -1,
+    "maxtrace" : -1
+  },
+  "metadata" : {
+    "builddate" : "2025-01-09T08:17:18.350Z",
+    "command" : "Run run$1 for 3",
+    "filename" : "models/fields-higher-arity.als",
+    "tracelength" : 1,
+    "sources" : {
+      "models/fields-higher-arity.als" : "some sig A, B, C {}\nsome sig D {\n  r: A -> some B,\n  s: A -> some B -> C,\n  t: A -> some B -> C -> D\n}\nrun { } for 3"
+    }
+  }
+}

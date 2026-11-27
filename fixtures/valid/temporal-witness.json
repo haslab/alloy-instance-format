@@ -1,0 +1,71 @@
+{
+  "states": [
+    {
+      "types": [
+        {
+          "name": "univ",
+          "atoms": [
+            "A$0"
+          ],
+          "parent": null
+        },
+        {
+          "name": "this/A",
+          "atoms": [
+            "A$0"
+          ],
+          "parent": "univ"
+        }
+      ],
+      "sets": [],
+      "rels": [],
+      "skolems": [
+        {
+          "name": "$witness",
+          "types": [
+            [
+              "this/A"
+            ]
+          ],
+          "atoms": [
+            [
+              "A$0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        {
+          "name": "univ",
+          "atoms": [],
+          "parent": null
+        },
+        {
+          "name": "this/A",
+          "atoms": [],
+          "parent": "univ"
+        }
+      ],
+      "sets": [],
+      "rels": [],
+      "skolems": [
+        {
+          "name": "$witness",
+          "types": [
+            [
+              "this/A"
+            ]
+          ],
+          "atoms": [
+            [
+              "A$0"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "loop": 0
+}

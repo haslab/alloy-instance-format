@@ -1,0 +1,45 @@
+{
+  "states": [
+    {
+      "types": [
+        {
+          "name": "univ",
+          "atoms": [
+            "Red$0",
+            "Blue$0"
+          ],
+          "parent": null
+        },
+        {
+          "name": "this/Color",
+          "atoms": [
+            "Red$0",
+            "Blue$0"
+          ],
+          "isAbstract": true,
+          "isEnum": true,
+          "parent": "univ"
+        },
+        {
+          "name": "this/Red",
+          "atoms": [
+            "Red$0"
+          ],
+          "isOne": true,
+          "parent": "this/Color"
+        },
+        {
+          "name": "this/Blue",
+          "atoms": [
+            "Blue$0"
+          ],
+          "isOne": true,
+          "parent": "this/Color"
+        }
+      ],
+      "sets": [],
+      "rels": []
+    }
+  ],
+  "loop": -1
+}

@@ -1,0 +1,80 @@
+{
+  "states" : [ {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/A",
+      "parent" : "univ",
+      "atoms" : [ "A$0" ],
+      "isSome" : true
+    }, {
+      "name" : "this/B",
+      "parent" : "univ",
+      "atoms" : [ "B$0" ],
+      "isSome" : true
+    }, {
+      "name" : "this/C",
+      "parent" : "univ",
+      "atoms" : [ "C$0", "C$1", "C$2" ],
+      "isSome" : true
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "A$0", "B$0", "C$0", "C$1", "C$2" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ {
+      "name" : "r",
+      "owner" : "this/C",
+      "types" : [ [ "this/C", "this/A" ] ],
+      "atoms" : [ [ "C$0", "A$0" ], [ "C$1", "A$0" ], [ "C$2", "A$0" ] ]
+    } ],
+    "skolems" : [ {
+      "name" : "$this/f",
+      "types" : [ [ "univ" ] ],
+      "atoms" : [ [ "A$0" ], [ "B$0" ], [ "-8" ], [ "-7" ], [ "-6" ], [ "-5" ], [ "-4" ], [ "-3" ], [ "-2" ], [ "-1" ], [ "0" ], [ "1" ], [ "2" ], [ "3" ], [ "4" ], [ "5" ], [ "6" ], [ "7" ] ]
+    }, {
+      "name" : "$this/g",
+      "types" : [ [ "this/C" ] ],
+      "atoms" : [ [ "C$0" ], [ "C$1" ], [ "C$2" ] ]
+    }, {
+      "name" : "$this/h",
+      "types" : [ [ "this/C", "this/A" ] ],
+      "atoms" : [ [ "C$0", "A$0" ], [ "C$1", "A$0" ], [ "C$2", "A$0" ] ]
+    }, {
+      "name" : "$this/h",
+      "types" : [ [ "this/C", "this/A", "univ" ] ],
+      "atoms" : [ [ "C$0", "A$0", "A$0" ], [ "C$1", "A$0", "A$0" ], [ "C$2", "A$0", "A$0" ] ]
+    } ]
+  } ],
+  "loop" : -1,
+  "scope" : {
+    "bitwidth" : 4,
+    "maxseq" : 3,
+    "mintrace" : -1,
+    "maxtrace" : -1
+  },
+  "metadata" : {
+    "builddate" : "2025-01-09T08:17:18.350Z",
+    "command" : "Run run$1 for 3",
+    "filename" : "models/skolems-funs.als",
+    "tracelength" : 1,
+    "sources" : {
+      "models/skolems-funs.als" : "some sig A, B {}\nsome sig C { r : A }\n\nfun f: univ {\n\tuniv - r.A\n}\n\nfun g: C {\n\tr.A \n}\n\nfun h: C -> A {\n\tr\n}\n\nfun h: C -> A -> univ {\n\tr -> A\n}\n\n\nrun {} for 3"
+    }
+  }
+}

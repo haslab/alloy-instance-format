@@ -1,0 +1,28 @@
+{
+  "states": [
+    {
+      "types": [
+        {
+          "name": "univ",
+          "atoms": [
+            "A$0"
+          ],
+          "parent": null
+        },
+        {
+          "name": "A",
+          "parents": [
+            "univ"
+          ],
+          "atoms": [
+            "A$0"
+          ],
+          "parent": "univ"
+        }
+      ],
+      "sets": [],
+      "rels": []
+    }
+  ],
+  "loop": -1
+}

@@ -1,0 +1,62 @@
+<alloy builddate="2025-01-09T08:17:18.350Z">
+
+<instance bitwidth="4" maxseq="3" mintrace="1" maxtrace="10" command="Run run$1 for 3" filename="models/skolems-funs-var.als" tracelength="2" looplength="2">
+
+<sig label="seq/Int" ID="0" parentID="1" builtin="yes">
+</sig>
+
+<sig label="Int" ID="1" parentID="2" builtin="yes">
+</sig>
+
+<sig label="String" ID="3" parentID="2" builtin="yes">
+</sig>
+
+<sig label="this/X" ID="4" parentID="2">
+   <atom label="X$0"/>
+</sig>
+
+<field label="r" ID="5" parentID="4" var="yes">
+   <tuple> <atom label="X$0"/> <atom label="X$0"/> </tuple>
+   <types> <type ID="4"/> <type ID="4"/> </types>
+</field>
+
+<sig label="univ" ID="2" builtin="yes">
+</sig>
+
+<skolem label="$this/x" ID="m0">
+   <tuple> <atom label="X$0"/> </tuple>
+   <types> <type ID="4"/> </types>
+</skolem>
+
+</instance>
+<instance bitwidth="4" maxseq="3" mintrace="1" maxtrace="10" command="Run run$1 for 3" filename="models/skolems-funs-var.als" tracelength="2" looplength="2">
+
+<sig label="seq/Int" ID="0" parentID="1" builtin="yes">
+</sig>
+
+<sig label="Int" ID="1" parentID="2" builtin="yes">
+</sig>
+
+<sig label="String" ID="3" parentID="2" builtin="yes">
+</sig>
+
+<sig label="this/X" ID="4" parentID="2">
+   <atom label="X$0"/>
+</sig>
+
+<field label="r" ID="5" parentID="4" var="yes">
+   <types> <type ID="4"/> <type ID="4"/> </types>
+</field>
+
+<sig label="univ" ID="2" builtin="yes">
+</sig>
+
+<skolem label="$this/x" ID="m0">
+   <types> <type ID="4"/> </types>
+</skolem>
+
+</instance>
+
+<source filename="models/skolems-funs-var.als" content="sig X {&#x000a;  var r : set X&#x000a;}&#x000a;&#x000a;fun x : X {&#x000a;&#x0009;r.X&#x000a;}&#x000a;&#x000a;run { always x != x&apos; } for 3"/>
+
+</alloy>

@@ -1,0 +1,262 @@
+{
+  "states" : [ {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2", "3" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/X",
+      "parent" : "univ",
+      "atoms" : [ "X$0", "X$1" ]
+    }, {
+      "name" : "this/A",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isVar" : true
+    }, {
+      "name" : "this/B",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isVar" : true
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "X$0", "X$1" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ {
+      "name" : "r",
+      "owner" : "this/X",
+      "types" : [ [ "this/X", "this/X" ] ],
+      "atoms" : [ [ "X$0", "X$1" ], [ "X$1", "X$1" ] ],
+      "isVar" : true
+    }, {
+      "name" : "r",
+      "owner" : "this/A",
+      "types" : [ [ "this/A", "this/A" ] ],
+      "atoms" : [ ],
+      "isVar" : true
+    }, {
+      "name" : "s",
+      "owner" : "this/A",
+      "types" : [ [ "this/A", "this/A", "this/B" ] ],
+      "atoms" : [ ],
+      "isVar" : true
+    }, {
+      "name" : "t",
+      "owner" : "this/A",
+      "types" : [ [ "this/A", "this/X" ] ],
+      "atoms" : [ ],
+      "isVar" : true
+    }, {
+      "name" : "r",
+      "owner" : "this/B",
+      "types" : [ [ "this/B", "this/A" ] ],
+      "atoms" : [ ],
+      "isVar" : true
+    }, {
+      "name" : "s",
+      "owner" : "this/B",
+      "types" : [ [ "this/B", "this/A", "this/B" ] ],
+      "atoms" : [ ],
+      "isVar" : true
+    }, {
+      "name" : "t",
+      "owner" : "this/B",
+      "types" : [ [ "this/B", "this/X" ] ],
+      "atoms" : [ ],
+      "isVar" : true
+    } ],
+    "skolems" : [ ]
+  }, {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2", "3" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/X",
+      "parent" : "univ",
+      "atoms" : [ "X$0", "X$1" ]
+    }, {
+      "name" : "this/A",
+      "parent" : "univ",
+      "atoms" : [ "A$0", "A$1" ],
+      "isVar" : true
+    }, {
+      "name" : "this/B",
+      "parent" : "univ",
+      "atoms" : [ "B$0", "B$1", "B$2" ],
+      "isVar" : true
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "X$0", "X$1", "A$0", "A$1", "B$0", "B$1", "B$2" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ {
+      "name" : "r",
+      "owner" : "this/X",
+      "types" : [ [ "this/X", "this/X" ] ],
+      "atoms" : [ [ "X$0", "X$0" ], [ "X$1", "X$1" ] ],
+      "isVar" : true
+    }, {
+      "name" : "r",
+      "owner" : "this/A",
+      "types" : [ [ "this/A", "this/A" ] ],
+      "atoms" : [ [ "A$0", "A$0" ], [ "A$1", "A$1" ] ],
+      "isVar" : true
+    }, {
+      "name" : "s",
+      "owner" : "this/A",
+      "types" : [ [ "this/A", "this/A", "this/B" ] ],
+      "atoms" : [ [ "A$0", "A$0", "B$1" ], [ "A$0", "A$1", "B$0" ], [ "A$1", "A$0", "B$0" ], [ "A$1", "A$1", "B$0" ] ],
+      "isVar" : true
+    }, {
+      "name" : "t",
+      "owner" : "this/A",
+      "types" : [ [ "this/A", "this/X" ] ],
+      "atoms" : [ [ "A$0", "X$0" ], [ "A$1", "X$0" ] ],
+      "isVar" : true
+    }, {
+      "name" : "r",
+      "owner" : "this/B",
+      "types" : [ [ "this/B", "this/A" ] ],
+      "atoms" : [ [ "B$0", "A$0" ], [ "B$1", "A$0" ], [ "B$2", "A$0" ] ],
+      "isVar" : true
+    }, {
+      "name" : "s",
+      "owner" : "this/B",
+      "types" : [ [ "this/B", "this/A", "this/B" ] ],
+      "atoms" : [ [ "B$0", "A$0", "B$0" ], [ "B$0", "A$1", "B$0" ], [ "B$1", "A$0", "B$1" ], [ "B$1", "A$1", "B$1" ], [ "B$2", "A$0", "B$2" ], [ "B$2", "A$1", "B$2" ] ],
+      "isVar" : true
+    }, {
+      "name" : "t",
+      "owner" : "this/B",
+      "types" : [ [ "this/B", "this/X" ] ],
+      "atoms" : [ [ "B$0", "X$1" ], [ "B$1", "X$1" ], [ "B$2", "X$1" ] ],
+      "isVar" : true
+    } ],
+    "skolems" : [ ]
+  }, {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2", "3" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/X",
+      "parent" : "univ",
+      "atoms" : [ "X$0", "X$1" ]
+    }, {
+      "name" : "this/A",
+      "parent" : "univ",
+      "atoms" : [ "A$2" ],
+      "isVar" : true
+    }, {
+      "name" : "this/B",
+      "parent" : "univ",
+      "atoms" : [ "B$0", "B$1", "B$3", "B$2" ],
+      "isVar" : true
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "X$0", "X$1", "A$2", "B$0", "B$1", "B$3", "B$2" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ {
+      "name" : "r",
+      "owner" : "this/X",
+      "types" : [ [ "this/X", "this/X" ] ],
+      "atoms" : [ [ "X$0", "X$0" ], [ "X$1", "X$0" ] ],
+      "isVar" : true
+    }, {
+      "name" : "r",
+      "owner" : "this/A",
+      "types" : [ [ "this/A", "this/A" ] ],
+      "atoms" : [ [ "A$2", "A$2" ] ],
+      "isVar" : true
+    }, {
+      "name" : "s",
+      "owner" : "this/A",
+      "types" : [ [ "this/A", "this/A", "this/B" ] ],
+      "atoms" : [ [ "A$2", "A$2", "B$0" ] ],
+      "isVar" : true
+    }, {
+      "name" : "t",
+      "owner" : "this/A",
+      "types" : [ [ "this/A", "this/X" ] ],
+      "atoms" : [ [ "A$2", "X$0" ] ],
+      "isVar" : true
+    }, {
+      "name" : "r",
+      "owner" : "this/B",
+      "types" : [ [ "this/B", "this/A" ] ],
+      "atoms" : [ [ "B$0", "A$2" ], [ "B$1", "A$2" ], [ "B$3", "A$2" ], [ "B$2", "A$2" ] ],
+      "isVar" : true
+    }, {
+      "name" : "s",
+      "owner" : "this/B",
+      "types" : [ [ "this/B", "this/A", "this/B" ] ],
+      "atoms" : [ [ "B$0", "A$2", "B$0" ], [ "B$1", "A$2", "B$1" ], [ "B$3", "A$2", "B$3" ], [ "B$2", "A$2", "B$2" ] ],
+      "isVar" : true
+    }, {
+      "name" : "t",
+      "owner" : "this/B",
+      "types" : [ [ "this/B", "this/X" ] ],
+      "atoms" : [ [ "B$0", "X$0" ], [ "B$1", "X$0" ], [ "B$3", "X$0" ], [ "B$2", "X$0" ] ],
+      "isVar" : true
+    } ],
+    "skolems" : [ ]
+  } ],
+  "loop" : 0,
+  "scope" : {
+    "bitwidth" : 4,
+    "maxseq" : 4,
+    "mintrace" : 1,
+    "maxtrace" : 4
+  },
+  "metadata" : {
+    "builddate" : "2025-01-09T08:17:18.350Z",
+    "command" : "Run run$1 for 4 but 4 steps",
+    "filename" : "models/var-top-level.als",
+    "tracelength" : 3,
+    "sources" : {
+      "models/var-top-level.als" : "sig X {\n  var r : some X\n}\nvar sig A, B {\n  var r: some A,\n  var s: A -> some B,\n  var t: some X\n}\n\nrun { always {\n  A != A' and A != A'' and A' != A''\n  B != B' and B != B'' and B' != B''\n  X<:r != X<:r'\n}} for 4 but 4 steps"
+    }
+  }
+}

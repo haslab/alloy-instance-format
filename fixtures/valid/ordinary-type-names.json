@@ -1,0 +1,12 @@
+{
+  "states": [{
+    "types": [
+      {"name": "Root", "parent": null, "atoms": ["x", "y"]},
+      {"name": "univ", "parent": "Root", "atoms": ["x"]},
+      {"name": "Int", "parent": null, "atoms": ["not-an-integer"]}
+    ],
+    "sets": [],
+    "rels": []
+  }],
+  "loop": -1
+}

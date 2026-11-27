@@ -1,0 +1,85 @@
+<alloy builddate="2025-01-09T08:17:18.350Z">
+
+<instance bitwidth="4" maxseq="3" mintrace="-1" maxtrace="-1" command="Run run$1 for 3" filename="models/skolems-funs.als" tracelength="1" looplength="1">
+
+<sig label="seq/Int" ID="0" parentID="1" builtin="yes">
+</sig>
+
+<sig label="Int" ID="1" parentID="2" builtin="yes">
+</sig>
+
+<sig label="String" ID="3" parentID="2" builtin="yes">
+</sig>
+
+<sig label="this/A" ID="4" parentID="2" some="yes">
+   <atom label="A$0"/>
+</sig>
+
+<sig label="this/B" ID="5" parentID="2" some="yes">
+   <atom label="B$0"/>
+</sig>
+
+<sig label="this/C" ID="6" parentID="2" some="yes">
+   <atom label="C$0"/>
+   <atom label="C$1"/>
+   <atom label="C$2"/>
+</sig>
+
+<field label="r" ID="7" parentID="6">
+   <tuple> <atom label="C$0"/> <atom label="A$0"/> </tuple>
+   <tuple> <atom label="C$1"/> <atom label="A$0"/> </tuple>
+   <tuple> <atom label="C$2"/> <atom label="A$0"/> </tuple>
+   <types> <type ID="6"/> <type ID="4"/> </types>
+</field>
+
+<sig label="univ" ID="2" builtin="yes">
+</sig>
+
+<skolem label="$this/f" ID="m0">
+   <tuple> <atom label="A$0"/> </tuple>
+   <tuple> <atom label="B$0"/> </tuple>
+   <tuple> <atom label="-8"/> </tuple>
+   <tuple> <atom label="-7"/> </tuple>
+   <tuple> <atom label="-6"/> </tuple>
+   <tuple> <atom label="-5"/> </tuple>
+   <tuple> <atom label="-4"/> </tuple>
+   <tuple> <atom label="-3"/> </tuple>
+   <tuple> <atom label="-2"/> </tuple>
+   <tuple> <atom label="-1"/> </tuple>
+   <tuple> <atom label="0"/> </tuple>
+   <tuple> <atom label="1"/> </tuple>
+   <tuple> <atom label="2"/> </tuple>
+   <tuple> <atom label="3"/> </tuple>
+   <tuple> <atom label="4"/> </tuple>
+   <tuple> <atom label="5"/> </tuple>
+   <tuple> <atom label="6"/> </tuple>
+   <tuple> <atom label="7"/> </tuple>
+   <types> <type ID="2"/> </types>
+</skolem>
+
+<skolem label="$this/g" ID="m1">
+   <tuple> <atom label="C$0"/> </tuple>
+   <tuple> <atom label="C$1"/> </tuple>
+   <tuple> <atom label="C$2"/> </tuple>
+   <types> <type ID="6"/> </types>
+</skolem>
+
+<skolem label="$this/h" ID="m2">
+   <tuple> <atom label="C$0"/> <atom label="A$0"/> </tuple>
+   <tuple> <atom label="C$1"/> <atom label="A$0"/> </tuple>
+   <tuple> <atom label="C$2"/> <atom label="A$0"/> </tuple>
+   <types> <type ID="6"/> <type ID="4"/> </types>
+</skolem>
+
+<skolem label="$this/h" ID="m3">
+   <tuple> <atom label="C$0"/> <atom label="A$0"/> <atom label="A$0"/> </tuple>
+   <tuple> <atom label="C$1"/> <atom label="A$0"/> <atom label="A$0"/> </tuple>
+   <tuple> <atom label="C$2"/> <atom label="A$0"/> <atom label="A$0"/> </tuple>
+   <types> <type ID="6"/> <type ID="4"/> <type ID="2"/> </types>
+</skolem>
+
+</instance>
+
+<source filename="models/skolems-funs.als" content="some sig A, B {}&#x000a;some sig C { r : A }&#x000a;&#x000a;fun f: univ {&#x000a;&#x0009;univ - r.A&#x000a;}&#x000a;&#x000a;fun g: C {&#x000a;&#x0009;r.A &#x000a;}&#x000a;&#x000a;fun h: C -&gt; A {&#x000a;&#x0009;r&#x000a;}&#x000a;&#x000a;fun h: C -&gt; A -&gt; univ {&#x000a;&#x0009;r -&gt; A&#x000a;}&#x000a;&#x000a;&#x000a;run {} for 3"/>
+
+</alloy>

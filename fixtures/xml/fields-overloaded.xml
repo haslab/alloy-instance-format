@@ -1,0 +1,49 @@
+<alloy builddate="2025-01-09T08:17:18.350Z">
+
+<instance bitwidth="4" maxseq="3" mintrace="-1" maxtrace="-1" command="Run run$1 for 3" filename="models/fields-overloaded.als" tracelength="1" looplength="1">
+
+<sig label="seq/Int" ID="0" parentID="1" builtin="yes">
+</sig>
+
+<sig label="Int" ID="1" parentID="2" builtin="yes">
+</sig>
+
+<sig label="String" ID="3" parentID="2" builtin="yes">
+</sig>
+
+<sig label="this/A" ID="4" parentID="2" some="yes">
+   <atom label="A$0"/>
+</sig>
+
+<field label="r" ID="5" parentID="4">
+   <tuple> <atom label="A$0"/> <atom label="C$0"/> </tuple>
+   <tuple> <atom label="A$0"/> <atom label="C$1"/> </tuple>
+   <tuple> <atom label="A$0"/> <atom label="C$2"/> </tuple>
+   <types> <type ID="4"/> <type ID="6"/> </types>
+</field>
+
+<sig label="this/B" ID="7" parentID="2" some="yes">
+   <atom label="B$0"/>
+</sig>
+
+<field label="r" ID="8" parentID="7">
+   <tuple> <atom label="B$0"/> <atom label="C$0"/> </tuple>
+   <tuple> <atom label="B$0"/> <atom label="C$1"/> </tuple>
+   <tuple> <atom label="B$0"/> <atom label="C$2"/> </tuple>
+   <types> <type ID="7"/> <type ID="6"/> </types>
+</field>
+
+<sig label="this/C" ID="6" parentID="2">
+   <atom label="C$0"/>
+   <atom label="C$1"/>
+   <atom label="C$2"/>
+</sig>
+
+<sig label="univ" ID="2" builtin="yes">
+</sig>
+
+</instance>
+
+<source filename="models/fields-overloaded.als" content="some sig A { r: some C }&#x000a;some sig B { r: some C }&#x000a;sig C {}&#x000a;&#x000a;run { } for 3 &#x000a;"/>
+
+</alloy>

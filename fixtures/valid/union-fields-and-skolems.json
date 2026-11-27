@@ -1,0 +1,174 @@
+{
+  "states": [
+    {
+      "types": [
+        {
+          "name": "univ",
+          "atoms": [
+            "A$0",
+            "B$0",
+            "C$0"
+          ],
+          "parent": null
+        },
+        {
+          "name": "this/A",
+          "atoms": [
+            "A$0"
+          ],
+          "parent": "univ"
+        },
+        {
+          "name": "this/B",
+          "atoms": [
+            "B$0"
+          ],
+          "parent": "univ"
+        },
+        {
+          "name": "this/C",
+          "atoms": [
+            "C$0"
+          ],
+          "parent": "univ"
+        }
+      ],
+      "sets": [
+        {
+          "name": "this/X",
+          "parents": [
+            "this/A",
+            "this/B"
+          ],
+          "atoms": [
+            "A$0",
+            "B$0"
+          ],
+          "isExact": true
+        }
+      ],
+      "rels": [
+        {
+          "name": "r",
+          "owner": "this/X",
+          "types": [
+            [
+              "this/A",
+              "this/C"
+            ],
+            [
+              "this/B",
+              "this/C"
+            ]
+          ],
+          "atoms": [
+            [
+              "A$0",
+              "C$0"
+            ],
+            [
+              "B$0",
+              "C$0"
+            ]
+          ],
+          "isPrivate": true
+        },
+        {
+          "name": "r",
+          "owner": "this/C",
+          "types": [
+            [
+              "this/C",
+              "this/A"
+            ],
+            [
+              "this/C",
+              "this/B"
+            ]
+          ],
+          "atoms": [
+            [
+              "C$0",
+              "A$0"
+            ],
+            [
+              "C$0",
+              "B$0"
+            ]
+          ]
+        },
+        {
+          "name": "s",
+          "owner": "this/C",
+          "types": [
+            [
+              "this/C",
+              "this/A",
+              "this/B"
+            ],
+            [
+              "this/C",
+              "this/B",
+              "this/A"
+            ]
+          ],
+          "atoms": [
+            [
+              "C$0",
+              "A$0",
+              "B$0"
+            ],
+            [
+              "C$0",
+              "B$0",
+              "A$0"
+            ]
+          ]
+        },
+        {
+          "name": "empty",
+          "owner": "this/X",
+          "types": [
+            [
+              "this/A",
+              "this/C"
+            ],
+            [
+              "this/B",
+              "this/C"
+            ]
+          ],
+          "atoms": []
+        }
+      ],
+      "skolems": [
+        {
+          "name": "$witness",
+          "types": [
+            [
+              "this/A"
+            ],
+            [
+              "this/B"
+            ]
+          ],
+          "atoms": [
+            [
+              "A$0"
+            ]
+          ]
+        },
+        {
+          "name": "$empty",
+          "types": [
+            [
+              "this/C"
+            ]
+          ],
+          "atoms": []
+        }
+      ]
+    }
+  ],
+  "loop": -1
+}

@@ -1,0 +1,28 @@
+{
+  "analyzerVersion": "6.2.0",
+  "analyzerBuild": "6.2.0.202501090817",
+  "loopEncoding": "looplength",
+  "artifact": {
+    "url": "https://github.com/AlloyTools/org.alloytools.alloy/releases/download/v6.2.0/org.alloytools.alloy.dist.jar",
+    "sha256": "6b8c1cb5bc93bedfc7c61435c4e1ab6e688a242dc702a394628d9a9801edb78d"
+  },
+  "generator": "scripts/GenerateXmlFixtures.java",
+  "fixtures": [
+    { "name": "builtin-int", "features": ["subset of Int", "integer-valued fields"] },
+    { "name": "builtin-seq", "features": ["sequence indices", "sequence-valued fields", "scope metadata"] },
+    { "name": "builtin-string", "features": ["String literals", "subset of String", "String-valued fields"] },
+    { "name": "enumerations", "features": ["enum signature", "enum members", "field targeting enum"] },
+    { "name": "fields-higher-arity", "features": ["ternary relation", "quaternary relation", "five-column relation"] },
+    { "name": "fields-overloaded", "features": ["duplicate field labels", "distinct owner identifiers"] },
+    { "name": "fields-union", "features": ["union-valued fields", "multiple type alternatives", "subset field owner"] },
+    { "name": "hierarchy-exact-union", "features": ["exact subset", "union parents", "subset-owned fields"] },
+    { "name": "hierarchy-subsets", "features": ["abstract signature", "inheritance", "multiple subset parents"] },
+    { "name": "skolems-funs", "features": ["evaluated functions", "overloaded functions", "higher-arity skolems"] },
+    { "name": "skolems-funs-var", "features": ["mutable relation", "evaluated function across states"] },
+    { "name": "skolems-some", "features": ["existential witness", "typed skolem"] },
+    { "name": "skolems-some-var", "features": ["temporal witness", "mutable signature", "trace-wide skolem domain"] },
+    { "name": "skolems-funs-past", "features": ["past-time function", "evaluated function skolem", "additional loop unrolling"] },
+    { "name": "var-subset", "features": ["mutable subset", "mutable subset-owned fields", "changing membership"] },
+    { "name": "var-top-level", "features": ["mutable primary signatures", "overloaded fields", "changing membership"] }
+  ]
+}

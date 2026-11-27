@@ -1,0 +1,39 @@
+{
+  "states": [
+    {
+      "types": [
+        {
+          "name": "A",
+          "atoms": [],
+          "isOne": true,
+          "isSome": true,
+          "isAbstract": true,
+          "isVar": "uninterpreted",
+          "isPrivate": {
+            "future": "annotation"
+          },
+          "parent": null
+        }
+      ],
+      "sets": [],
+      "rels": [],
+      "metadata": {
+        "tracelength": 999
+      }
+    }
+  ],
+  "loop": -1,
+  "scope": {
+    "bitwidth": "unknown",
+    "maxtrace": -999
+  },
+  "metadata": {
+    "tracelength": 300,
+    "metamodel": true,
+    "builddate": null,
+    "command": 12,
+    "sources": {
+      "example.als": "one sig A {}"
+    }
+  }
+}

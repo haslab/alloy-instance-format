@@ -1,0 +1,179 @@
+{
+  "states": [
+    {
+      "types": [
+        {
+          "name": "univ",
+          "atoms": [
+            "Person$0",
+            "Room$0",
+            "Room$1",
+            "Day$0",
+            "Day$1",
+            "Item$0"
+          ],
+          "parent": null
+        },
+        {
+          "name": "Person",
+          "atoms": [
+            "Person$0"
+          ],
+          "parent": "univ"
+        },
+        {
+          "name": "Room",
+          "atoms": [
+            "Room$0",
+            "Room$1"
+          ],
+          "parent": "univ"
+        },
+        {
+          "name": "Day",
+          "atoms": [
+            "Day$0",
+            "Day$1"
+          ],
+          "parent": "univ"
+        },
+        {
+          "name": "Item",
+          "atoms": [
+            "Item$0"
+          ],
+          "parent": "univ"
+        }
+      ],
+      "sets": [],
+      "rels": [
+        {
+          "name": "visits",
+          "types": [
+            [
+              "Person",
+              "Day",
+              "Room"
+            ]
+          ],
+          "atoms": [
+            [
+              "Person$0",
+              "Day$0",
+              "Room$0"
+            ]
+          ],
+          "owner": "Person"
+        },
+        {
+          "name": "books",
+          "types": [
+            [
+              "Person",
+              "Room",
+              "Day",
+              "Item"
+            ]
+          ],
+          "atoms": [
+            [
+              "Person$0",
+              "Room$0",
+              "Day$0",
+              "Item$0"
+            ]
+          ],
+          "owner": "Person"
+        }
+      ]
+    },
+    {
+      "types": [
+        {
+          "name": "univ",
+          "atoms": [
+            "Person$0",
+            "Room$0",
+            "Room$1",
+            "Day$0",
+            "Day$1",
+            "Item$0"
+          ],
+          "parent": null
+        },
+        {
+          "name": "Person",
+          "atoms": [
+            "Person$0"
+          ],
+          "parent": "univ"
+        },
+        {
+          "name": "Room",
+          "atoms": [
+            "Room$0",
+            "Room$1"
+          ],
+          "parent": "univ"
+        },
+        {
+          "name": "Day",
+          "atoms": [
+            "Day$0",
+            "Day$1"
+          ],
+          "parent": "univ"
+        },
+        {
+          "name": "Item",
+          "atoms": [
+            "Item$0"
+          ],
+          "parent": "univ"
+        }
+      ],
+      "sets": [],
+      "rels": [
+        {
+          "name": "visits",
+          "types": [
+            [
+              "Person",
+              "Day",
+              "Room"
+            ]
+          ],
+          "atoms": [
+            [
+              "Person$0",
+              "Day$1",
+              "Room$0"
+            ]
+          ],
+          "owner": "Person"
+        },
+        {
+          "name": "books",
+          "types": [
+            [
+              "Person",
+              "Room",
+              "Day",
+              "Item"
+            ]
+          ],
+          "atoms": [
+            [
+              "Person$0",
+              "Room$1",
+              "Day$1",
+              "Item$0"
+            ]
+          ],
+          "owner": "Person"
+        }
+      ]
+    }
+  ],
+  "loop": 0
+}

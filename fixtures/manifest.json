@@ -1,0 +1,77 @@
+{
+  "valid": [
+    "valid/forest.json",
+    "valid/ordinary-type-names.json",
+    "valid/changing-roots-trace.json",
+    "valid/instance.json",
+    "valid/mutable-domain-trace.json",
+    "valid/static-types-trace.json",
+    "valid/higher-arity.json",
+    "valid/higher-arity-trace.json",
+    "valid/empty-instance.json",
+    "valid/single-state-loop.json",
+    "valid/union-fields-and-skolems.json",
+    "valid/repeated-skolem-names.json",
+    "valid/enumerations.json",
+    "valid/builtin-subset.json",
+    "valid/temporal-witness.json",
+    "valid/optional-metadata.json"
+  ],
+  "invalid": [
+    {
+      "file": "invalid/mixed-parent-fields.json",
+      "stage": "schema",
+      "reason": "A primitive type has parent, not a subset parents list."
+    },
+    {
+      "file": "invalid/missing-parents.json",
+      "stage": "schema",
+      "reason": "A primitive type must explicitly provide its nullable parent."
+    },
+    {
+      "file": "invalid/multiple-type-parents.json",
+      "stage": "schema",
+      "reason": "Only subsets can have multiple parents."
+    },
+    {
+      "file": "invalid/untyped-relation.json",
+      "stage": "schema",
+      "reason": "Relation-column types are required even for empty relations."
+    },
+    {
+      "file": "invalid/untyped-empty-relation.json",
+      "stage": "schema",
+      "reason": "Relation-column types are required even for empty relations."
+    },
+    {
+      "file": "invalid/missing-loop.json",
+      "stage": "schema",
+      "reason": "The loop discriminator is explicit."
+    },
+    {
+      "file": "invalid/missing-state-array.json",
+      "stage": "schema",
+      "reason": "Every state contains all three arrays."
+    },
+    {
+      "file": "invalid/loop-out-of-range.json",
+      "stage": "semantic",
+      "reason": "A loop refers to an existing state."
+    },
+    {
+      "file": "invalid/multiple-static-states.json",
+      "stage": "schema",
+      "reason": "A non-trace has exactly one state."
+    },
+    {
+      "file": "invalid/alternative-length-mismatch.json",
+      "stage": "semantic",
+      "reason": "All typing alternatives must have the same column count."
+    },
+    {
+      "file": "invalid/tuple-length-mismatch.json",
+      "stage": "semantic",
+      "reason": "Tuple lengths must equal column-type count."
+    }
+  ]
+}

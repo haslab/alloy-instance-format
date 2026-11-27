@@ -1,0 +1,62 @@
+{
+  "states" : [ {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2", "3" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/X",
+      "parent" : "univ",
+      "atoms" : [ "X$0" ]
+    }, {
+      "name" : "this/Y",
+      "parent" : "univ",
+      "atoms" : [ "Y$0", "Y$1", "Y$2" ]
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "X$0", "Y$0", "Y$1", "Y$2" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ {
+      "name" : "r",
+      "owner" : "this/Y",
+      "types" : [ [ "this/Y", "seq/Int", "this/X" ] ],
+      "atoms" : [ [ "Y$1", "0", "X$0" ], [ "Y$2", "0", "X$0" ], [ "Y$2", "1", "X$0" ], [ "Y$2", "2", "X$0" ], [ "Y$2", "3", "X$0" ] ]
+    }, {
+      "name" : "s",
+      "owner" : "this/Y",
+      "types" : [ [ "this/Y", "seq/Int", "this/X", "this/Y" ] ],
+      "atoms" : [ [ "Y$1", "0", "X$0", "Y$1" ], [ "Y$1", "1", "X$0", "Y$1" ], [ "Y$1", "2", "X$0", "Y$1" ], [ "Y$2", "0", "X$0", "Y$1" ], [ "Y$2", "1", "X$0", "Y$0" ], [ "Y$2", "2", "X$0", "Y$2" ], [ "Y$2", "3", "X$0", "Y$1" ] ]
+    } ],
+    "skolems" : [ ]
+  } ],
+  "loop" : -1,
+  "scope" : {
+    "bitwidth" : 4,
+    "maxseq" : 4,
+    "mintrace" : -1,
+    "maxtrace" : -1
+  },
+  "metadata" : {
+    "builddate" : "2025-01-09T08:17:18.350Z",
+    "command" : "Run run$1 for 3 but 4 seq, exactly 3 Y",
+    "filename" : "models/builtin-seq.als",
+    "tracelength" : 1,
+    "sources" : {
+      "models/builtin-seq.als" : "sig X {}\nsig Y {\n  r: seq X,\n  s: seq X -> Y\n}\n\nrun { \n\tall disj y1,y2:Y | inds[y1.r] != inds[y2.r] and ((y1.s).Y).X != ((y2.s).Y).X\n} for 3 but exactly 3 Y, 4 seq\n"
+    }
+  }
+}

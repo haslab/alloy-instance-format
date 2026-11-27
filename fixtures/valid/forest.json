@@ -1,0 +1,17 @@
+{
+  "states": [{
+    "types": [
+      {"name": "Person", "parent": null, "atoms": ["P0", "P1"]},
+      {"name": "Employee", "parent": "Person", "atoms": ["P1"]},
+      {"name": "Room", "parent": null, "atoms": ["R0"]}
+    ],
+    "sets": [
+      {"name": "Chosen", "parents": ["Person", "Room"], "atoms": ["P1", "R0"]},
+      {"name": "OnCall", "parents": ["Chosen"], "atoms": ["P1"]}
+    ],
+    "rels": [
+      {"name": "visits", "owner": "Person", "types": [["Person", "Room"]], "atoms": [["P0", "R0"]]}
+    ]
+  }],
+  "loop": -1
+}

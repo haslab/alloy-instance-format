@@ -1,0 +1,56 @@
+{
+  "states": [
+    {
+      "types": [
+        {
+          "name": "univ",
+          "atoms": [
+            "-2",
+            "-1",
+            "0",
+            "1"
+          ],
+          "parent": null
+        },
+        {
+          "name": "Int",
+          "atoms": [
+            "-2",
+            "-1",
+            "0",
+            "1"
+          ],
+          "isBuiltin": true,
+          "parent": "univ"
+        },
+        {
+          "name": "seq/Int",
+          "atoms": [
+            "0",
+            "1"
+          ],
+          "isBuiltin": true,
+          "parent": "Int"
+        }
+      ],
+      "sets": [
+        {
+          "name": "this/X",
+          "parents": [
+            "Int"
+          ],
+          "atoms": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "rels": []
+    }
+  ],
+  "loop": -1,
+  "scope": {
+    "bitwidth": 2,
+    "maxseq": 2
+  }
+}

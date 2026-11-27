@@ -1,0 +1,93 @@
+{
+  "scope": {
+    "bitwidth": 4,
+    "maxseq": 4,
+    "mintrace": 1,
+    "maxtrace": 3
+  },
+  "states": [
+    {
+      "types": [
+        {
+          "name": "univ",
+          "atoms": [
+            "Node$0"
+          ],
+          "parent": null
+        },
+        {
+          "name": "Node",
+          "isVar": true,
+          "atoms": [
+            "Node$0"
+          ],
+          "parent": "univ"
+        }
+      ],
+      "sets": [],
+      "rels": []
+    },
+    {
+      "types": [
+        {
+          "name": "univ",
+          "atoms": [
+            "Node$0",
+            "Node$1"
+          ],
+          "parent": null
+        },
+        {
+          "name": "Node",
+          "isVar": true,
+          "atoms": [
+            "Node$0",
+            "Node$1"
+          ],
+          "parent": "univ"
+        }
+      ],
+      "sets": [],
+      "rels": [
+        {
+          "name": "next",
+          "types": [
+            [
+              "Node",
+              "Node"
+            ]
+          ],
+          "atoms": [
+            [
+              "Node$0",
+              "Node$1"
+            ]
+          ],
+          "owner": "Node"
+        }
+      ]
+    },
+    {
+      "types": [
+        {
+          "name": "univ",
+          "atoms": [
+            "Node$0"
+          ],
+          "parent": null
+        },
+        {
+          "name": "Node",
+          "isVar": true,
+          "atoms": [
+            "Node$0"
+          ],
+          "parent": "univ"
+        }
+      ],
+      "sets": [],
+      "rels": []
+    }
+  ],
+  "loop": 1
+}

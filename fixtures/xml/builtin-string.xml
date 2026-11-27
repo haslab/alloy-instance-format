@@ -1,0 +1,64 @@
+<alloy builddate="2025-01-09T08:17:18.350Z">
+
+<instance bitwidth="4" maxseq="3" mintrace="-1" maxtrace="-1" command="Run run$1 for 3 but exactly 4 String" filename="models/builtin-string.als" tracelength="1" looplength="1">
+
+<sig label="seq/Int" ID="0" parentID="1" builtin="yes">
+</sig>
+
+<sig label="Int" ID="1" parentID="2" builtin="yes">
+</sig>
+
+<sig label="String" ID="3" parentID="2" builtin="yes">
+   <atom label="&quot;String1&quot;"/>
+   <atom label="&quot;String0&quot;"/>
+   <atom label="&quot;String2&quot;"/>
+   <atom label="&quot;hello&quot;"/>
+</sig>
+
+<sig label="this/Y" ID="4" parentID="2" some="yes">
+   <atom label="Y$0"/>
+</sig>
+
+<field label="r" ID="5" parentID="4">
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String1&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String0&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String2&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;hello&quot;"/> </tuple>
+   <types> <type ID="4"/> <type ID="3"/> </types>
+</field>
+
+<field label="s" ID="6" parentID="4">
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String1&quot;"/> <atom label="&quot;String1&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String1&quot;"/> <atom label="&quot;String0&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String1&quot;"/> <atom label="&quot;String2&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String1&quot;"/> <atom label="&quot;hello&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String0&quot;"/> <atom label="&quot;String1&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String0&quot;"/> <atom label="&quot;String0&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String0&quot;"/> <atom label="&quot;String2&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String0&quot;"/> <atom label="&quot;hello&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String2&quot;"/> <atom label="&quot;String1&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String2&quot;"/> <atom label="&quot;String0&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String2&quot;"/> <atom label="&quot;String2&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;String2&quot;"/> <atom label="&quot;hello&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;hello&quot;"/> <atom label="&quot;String1&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;hello&quot;"/> <atom label="&quot;String0&quot;"/> </tuple>
+   <tuple> <atom label="Y$0"/> <atom label="&quot;hello&quot;"/> <atom label="&quot;String2&quot;"/> </tuple>
+   <types> <type ID="4"/> <type ID="3"/> <type ID="3"/> </types>
+</field>
+
+<sig label="univ" ID="2" builtin="yes">
+</sig>
+
+<sig label="this/X" ID="7" some="yes">
+   <atom label="&quot;String1&quot;"/>
+   <atom label="&quot;String0&quot;"/>
+   <atom label="&quot;String2&quot;"/>
+   <atom label="&quot;hello&quot;"/>
+   <type ID="3"/>
+</sig>
+
+</instance>
+
+<source filename="models/builtin-string.als" content="some sig X in String {}&#x000a;some sig Y {&#x000a;    r : some String,&#x000a;    s : X -&gt; some String&#x000a;}&#x000a;&#x000a;fact {&#x000a;    &quot;hello&quot; in X&#x000a;}&#x000a;&#x000a;run {} for 3 but exactly 4 String&#x000a;"/>
+
+</alloy>

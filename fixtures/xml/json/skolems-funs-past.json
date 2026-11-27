@@ -1,0 +1,175 @@
+{
+  "states" : [ {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2", "3" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/A",
+      "parent" : "univ",
+      "atoms" : [ "A$0", "A$1" ]
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "A$0", "A$1" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ {
+      "name" : "r",
+      "owner" : "this/A",
+      "types" : [ [ "this/A", "this/A" ] ],
+      "atoms" : [ ],
+      "isVar" : true
+    } ],
+    "skolems" : [ {
+      "name" : "$this/x",
+      "types" : [ [ "this/A" ] ],
+      "atoms" : [ ]
+    } ]
+  }, {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2", "3" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/A",
+      "parent" : "univ",
+      "atoms" : [ "A$0", "A$1" ]
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "A$0", "A$1" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ {
+      "name" : "r",
+      "owner" : "this/A",
+      "types" : [ [ "this/A", "this/A" ] ],
+      "atoms" : [ [ "A$0", "A$0" ], [ "A$0", "A$1" ], [ "A$1", "A$0" ], [ "A$1", "A$1" ] ],
+      "isVar" : true
+    } ],
+    "skolems" : [ {
+      "name" : "$this/x",
+      "types" : [ [ "this/A" ] ],
+      "atoms" : [ [ "A$0" ], [ "A$1" ] ]
+    } ]
+  }, {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2", "3" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/A",
+      "parent" : "univ",
+      "atoms" : [ "A$0", "A$1" ]
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "A$0", "A$1" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ {
+      "name" : "r",
+      "owner" : "this/A",
+      "types" : [ [ "this/A", "this/A" ] ],
+      "atoms" : [ ],
+      "isVar" : true
+    } ],
+    "skolems" : [ {
+      "name" : "$this/x",
+      "types" : [ [ "this/A" ] ],
+      "atoms" : [ [ "A$0" ], [ "A$1" ] ]
+    } ]
+  }, {
+    "types" : [ {
+      "name" : "seq/Int",
+      "parent" : "Int",
+      "atoms" : [ "0", "1", "2", "3" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "Int",
+      "parent" : "univ",
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7" ],
+      "isBuiltin" : true
+    }, {
+      "name" : "String",
+      "parent" : "univ",
+      "atoms" : [ ],
+      "isBuiltin" : true
+    }, {
+      "name" : "this/A",
+      "parent" : "univ",
+      "atoms" : [ "A$0", "A$1" ]
+    }, {
+      "name" : "univ",
+      "parent" : null,
+      "atoms" : [ "-8", "-7", "-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6", "7", "A$0", "A$1" ],
+      "isBuiltin" : true
+    } ],
+    "sets" : [ ],
+    "rels" : [ {
+      "name" : "r",
+      "owner" : "this/A",
+      "types" : [ [ "this/A", "this/A" ] ],
+      "atoms" : [ [ "A$0", "A$0" ], [ "A$0", "A$1" ], [ "A$1", "A$0" ], [ "A$1", "A$1" ] ],
+      "isVar" : true
+    } ],
+    "skolems" : [ {
+      "name" : "$this/x",
+      "types" : [ [ "this/A" ] ],
+      "atoms" : [ [ "A$0" ], [ "A$1" ] ]
+    } ]
+  } ],
+  "loop" : 2,
+  "scope" : {
+    "bitwidth" : 4,
+    "maxseq" : 4,
+    "mintrace" : 2,
+    "maxtrace" : 2
+  },
+  "metadata" : {
+    "builddate" : "2025-01-09T08:17:18.350Z",
+    "command" : "Run run$1 for 2..2 steps, exactly 2 A",
+    "filename" : "models/skolems-funs-past.als",
+    "tracelength" : 2,
+    "sources" : {
+      "models/skolems-funs-past.als" : "sig A { \n  var r: set A \n}\nfact {\n  no r\n  always r' = A -> A - r\n}\nfun x: set A { { a : A | once some a.r} }\nrun {} for exactly 2 A, 2..2 steps\n"
+    }
+  }
+}

@@ -1,0 +1,219 @@
+<alloy builddate="2025-01-09T08:17:18.350Z">
+
+<instance bitwidth="4" maxseq="4" mintrace="1" maxtrace="4" command="Run run$1 for 4 but 4 steps" filename="models/var-top-level.als" tracelength="3" looplength="3">
+
+<sig label="seq/Int" ID="0" parentID="1" builtin="yes">
+</sig>
+
+<sig label="Int" ID="1" parentID="2" builtin="yes">
+</sig>
+
+<sig label="String" ID="3" parentID="2" builtin="yes">
+</sig>
+
+<sig label="this/X" ID="4" parentID="2">
+   <atom label="X$0"/>
+   <atom label="X$1"/>
+</sig>
+
+<field label="r" ID="5" parentID="4" var="yes">
+   <tuple> <atom label="X$0"/> <atom label="X$1"/> </tuple>
+   <tuple> <atom label="X$1"/> <atom label="X$1"/> </tuple>
+   <types> <type ID="4"/> <type ID="4"/> </types>
+</field>
+
+<sig label="this/A" ID="6" parentID="2" var="yes">
+</sig>
+
+<field label="r" ID="7" parentID="6" var="yes">
+   <types> <type ID="6"/> <type ID="6"/> </types>
+</field>
+
+<field label="s" ID="8" parentID="6" var="yes">
+   <types> <type ID="6"/> <type ID="6"/> <type ID="9"/> </types>
+</field>
+
+<field label="t" ID="10" parentID="6" var="yes">
+   <types> <type ID="6"/> <type ID="4"/> </types>
+</field>
+
+<sig label="this/B" ID="9" parentID="2" var="yes">
+</sig>
+
+<field label="r" ID="11" parentID="9" var="yes">
+   <types> <type ID="9"/> <type ID="6"/> </types>
+</field>
+
+<field label="s" ID="12" parentID="9" var="yes">
+   <types> <type ID="9"/> <type ID="6"/> <type ID="9"/> </types>
+</field>
+
+<field label="t" ID="13" parentID="9" var="yes">
+   <types> <type ID="9"/> <type ID="4"/> </types>
+</field>
+
+<sig label="univ" ID="2" builtin="yes">
+</sig>
+
+</instance>
+<instance bitwidth="4" maxseq="4" mintrace="1" maxtrace="4" command="Run run$1 for 4 but 4 steps" filename="models/var-top-level.als" tracelength="3" looplength="3">
+
+<sig label="seq/Int" ID="0" parentID="1" builtin="yes">
+</sig>
+
+<sig label="Int" ID="1" parentID="2" builtin="yes">
+</sig>
+
+<sig label="String" ID="3" parentID="2" builtin="yes">
+</sig>
+
+<sig label="this/X" ID="4" parentID="2">
+   <atom label="X$0"/>
+   <atom label="X$1"/>
+</sig>
+
+<field label="r" ID="5" parentID="4" var="yes">
+   <tuple> <atom label="X$0"/> <atom label="X$0"/> </tuple>
+   <tuple> <atom label="X$1"/> <atom label="X$1"/> </tuple>
+   <types> <type ID="4"/> <type ID="4"/> </types>
+</field>
+
+<sig label="this/A" ID="6" parentID="2" var="yes">
+   <atom label="A$0"/>
+   <atom label="A$1"/>
+</sig>
+
+<field label="r" ID="7" parentID="6" var="yes">
+   <tuple> <atom label="A$0"/> <atom label="A$0"/> </tuple>
+   <tuple> <atom label="A$1"/> <atom label="A$1"/> </tuple>
+   <types> <type ID="6"/> <type ID="6"/> </types>
+</field>
+
+<field label="s" ID="8" parentID="6" var="yes">
+   <tuple> <atom label="A$0"/> <atom label="A$0"/> <atom label="B$1"/> </tuple>
+   <tuple> <atom label="A$0"/> <atom label="A$1"/> <atom label="B$0"/> </tuple>
+   <tuple> <atom label="A$1"/> <atom label="A$0"/> <atom label="B$0"/> </tuple>
+   <tuple> <atom label="A$1"/> <atom label="A$1"/> <atom label="B$0"/> </tuple>
+   <types> <type ID="6"/> <type ID="6"/> <type ID="9"/> </types>
+</field>
+
+<field label="t" ID="10" parentID="6" var="yes">
+   <tuple> <atom label="A$0"/> <atom label="X$0"/> </tuple>
+   <tuple> <atom label="A$1"/> <atom label="X$0"/> </tuple>
+   <types> <type ID="6"/> <type ID="4"/> </types>
+</field>
+
+<sig label="this/B" ID="9" parentID="2" var="yes">
+   <atom label="B$0"/>
+   <atom label="B$1"/>
+   <atom label="B$2"/>
+</sig>
+
+<field label="r" ID="11" parentID="9" var="yes">
+   <tuple> <atom label="B$0"/> <atom label="A$0"/> </tuple>
+   <tuple> <atom label="B$1"/> <atom label="A$0"/> </tuple>
+   <tuple> <atom label="B$2"/> <atom label="A$0"/> </tuple>
+   <types> <type ID="9"/> <type ID="6"/> </types>
+</field>
+
+<field label="s" ID="12" parentID="9" var="yes">
+   <tuple> <atom label="B$0"/> <atom label="A$0"/> <atom label="B$0"/> </tuple>
+   <tuple> <atom label="B$0"/> <atom label="A$1"/> <atom label="B$0"/> </tuple>
+   <tuple> <atom label="B$1"/> <atom label="A$0"/> <atom label="B$1"/> </tuple>
+   <tuple> <atom label="B$1"/> <atom label="A$1"/> <atom label="B$1"/> </tuple>
+   <tuple> <atom label="B$2"/> <atom label="A$0"/> <atom label="B$2"/> </tuple>
+   <tuple> <atom label="B$2"/> <atom label="A$1"/> <atom label="B$2"/> </tuple>
+   <types> <type ID="9"/> <type ID="6"/> <type ID="9"/> </types>
+</field>
+
+<field label="t" ID="13" parentID="9" var="yes">
+   <tuple> <atom label="B$0"/> <atom label="X$1"/> </tuple>
+   <tuple> <atom label="B$1"/> <atom label="X$1"/> </tuple>
+   <tuple> <atom label="B$2"/> <atom label="X$1"/> </tuple>
+   <types> <type ID="9"/> <type ID="4"/> </types>
+</field>
+
+<sig label="univ" ID="2" builtin="yes">
+</sig>
+
+</instance>
+<instance bitwidth="4" maxseq="4" mintrace="1" maxtrace="4" command="Run run$1 for 4 but 4 steps" filename="models/var-top-level.als" tracelength="3" looplength="3">
+
+<sig label="seq/Int" ID="0" parentID="1" builtin="yes">
+</sig>
+
+<sig label="Int" ID="1" parentID="2" builtin="yes">
+</sig>
+
+<sig label="String" ID="3" parentID="2" builtin="yes">
+</sig>
+
+<sig label="this/X" ID="4" parentID="2">
+   <atom label="X$0"/>
+   <atom label="X$1"/>
+</sig>
+
+<field label="r" ID="5" parentID="4" var="yes">
+   <tuple> <atom label="X$0"/> <atom label="X$0"/> </tuple>
+   <tuple> <atom label="X$1"/> <atom label="X$0"/> </tuple>
+   <types> <type ID="4"/> <type ID="4"/> </types>
+</field>
+
+<sig label="this/A" ID="6" parentID="2" var="yes">
+   <atom label="A$2"/>
+</sig>
+
+<field label="r" ID="7" parentID="6" var="yes">
+   <tuple> <atom label="A$2"/> <atom label="A$2"/> </tuple>
+   <types> <type ID="6"/> <type ID="6"/> </types>
+</field>
+
+<field label="s" ID="8" parentID="6" var="yes">
+   <tuple> <atom label="A$2"/> <atom label="A$2"/> <atom label="B$0"/> </tuple>
+   <types> <type ID="6"/> <type ID="6"/> <type ID="9"/> </types>
+</field>
+
+<field label="t" ID="10" parentID="6" var="yes">
+   <tuple> <atom label="A$2"/> <atom label="X$0"/> </tuple>
+   <types> <type ID="6"/> <type ID="4"/> </types>
+</field>
+
+<sig label="this/B" ID="9" parentID="2" var="yes">
+   <atom label="B$0"/>
+   <atom label="B$1"/>
+   <atom label="B$3"/>
+   <atom label="B$2"/>
+</sig>
+
+<field label="r" ID="11" parentID="9" var="yes">
+   <tuple> <atom label="B$0"/> <atom label="A$2"/> </tuple>
+   <tuple> <atom label="B$1"/> <atom label="A$2"/> </tuple>
+   <tuple> <atom label="B$3"/> <atom label="A$2"/> </tuple>
+   <tuple> <atom label="B$2"/> <atom label="A$2"/> </tuple>
+   <types> <type ID="9"/> <type ID="6"/> </types>
+</field>
+
+<field label="s" ID="12" parentID="9" var="yes">
+   <tuple> <atom label="B$0"/> <atom label="A$2"/> <atom label="B$0"/> </tuple>
+   <tuple> <atom label="B$1"/> <atom label="A$2"/> <atom label="B$1"/> </tuple>
+   <tuple> <atom label="B$3"/> <atom label="A$2"/> <atom label="B$3"/> </tuple>
+   <tuple> <atom label="B$2"/> <atom label="A$2"/> <atom label="B$2"/> </tuple>
+   <types> <type ID="9"/> <type ID="6"/> <type ID="9"/> </types>
+</field>
+
+<field label="t" ID="13" parentID="9" var="yes">
+   <tuple> <atom label="B$0"/> <atom label="X$0"/> </tuple>
+   <tuple> <atom label="B$1"/> <atom label="X$0"/> </tuple>
+   <tuple> <atom label="B$3"/> <atom label="X$0"/> </tuple>
+   <tuple> <atom label="B$2"/> <atom label="X$0"/> </tuple>
+   <types> <type ID="9"/> <type ID="4"/> </types>
+</field>
+
+<sig label="univ" ID="2" builtin="yes">
+</sig>
+
+</instance>
+
+<source filename="models/var-top-level.als" content="sig X {&#x000a;  var r : some X&#x000a;}&#x000a;var sig A, B {&#x000a;  var r: some A,&#x000a;  var s: A -&gt; some B,&#x000a;  var t: some X&#x000a;}&#x000a;&#x000a;run { always {&#x000a;  A != A&apos; and A != A&apos;&apos; and A&apos; != A&apos;&apos;&#x000a;  B != B&apos; and B != B&apos;&apos; and B&apos; != B&apos;&apos;&#x000a;  X&lt;:r != X&lt;:r&apos;&#x000a;}} for 4 but 4 steps"/>
+
+</alloy>
